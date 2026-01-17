@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 44
+names: ['10c_h1', '10c_h2', '10d_h1', '10s_h1', '2c_h1', '2c_h2', '2d_h1', '2h_h2', '3c_h1', '3d_h1', '3h_h2', '3s_h1', '4d_h1', '4d_h2', '4h_h2', '4s_h2', '5c_h1', '5c_h2', '6c_h2', '6d_h1', '6d_h2', '6h_h1', '6s_h2', '7c_h2', '7h_h2', '7s_h1', '8c_h2', '8d_h1', '8h_h1', '8s_h2', '9c_h1', '9s_h1', '9s_h2', 'Ac_h1', 'Ac_h2', 'Ad_h2', 'As_h1', 'Jc_h2', 'Jh_h2', 'Js_h1', 'Kd_h1', 'Kd_h2', 'Qc_h2', 'Qd_h2']
+
+roboflow:
+  workspace: jangworkspace
+  project: redstar
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jangworkspace/redstar/dataset/2
